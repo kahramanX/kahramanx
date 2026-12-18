@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://kahraman.pro"><img src="https://img.shields.io/badge/Website-kahraman.pro-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kahraman.pro" /></a>
   <a href="https://www.linkedin.com/in/mustafa--kahraman"><img src="https://img.shields.io/badge/LinkedIn-mustafa--kahraman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="UPWORK_URL"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
+  <a href="https://www.upwork.com/freelancers/~014a9ab0f0d2aab6f3"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork" /></a>
   <a href="https://calendly.com/mkahraman-work/30min"><img src="https://img.shields.io/badge/Book_a_call-30_min-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a call" /></a>
 </p>
 
@@ -27,9 +27,13 @@ More about what I do, with case studies, is on **[kahraman.pro](https://kahraman
 ## 🚀 What I'm building now
 
 - **[SetupBook](https://setupbook.io)** is a free trading journal that syncs trades from MetaTrader, cTrader, TradeLocker, IBKR and exchanges. It includes Setup AI, a coach that answers from your own trades and writes a weekly review. I designed and built it alone: web app, iOS and Android app (bare React Native), payments and nine languages.
-- **Market Hours: Forex & Stocks** is a mobile app (Flutter) with a live world map, session timeline and market clock, plus a web companion.
-- **Passport.AI** is a passport, ID and visa photo app (Flutter, Firebase).
+- **[Market Hours](https://markethours.live)** shows which forex sessions and stock exchanges are open right now, in your time zone: a live world map, a 24-hour clock, killzones, lunch breaks and holidays. The web app is live; the iOS and Android app (Flutter) is on its way to the stores.
+- **PreChart: Chart Analysis AI** reads a chart screenshot and returns a data-driven technical analysis: market structure, key levels, zones and scenarios (Flutter, Firebase, Gemini).
+- **Passport AI** turns one selfie into a compliant passport, ID or visa photo for 250 countries, with print-ready sheets (Flutter, Firebase).
+- **English Vocabulary: 8000 Words** teaches the most common English words with swipe cards, audio, games and spaced repetition (Flutter).
 - **[Trading bot](https://github.com/kahramanX/trading-bot)** is an open-source crypto trading engine in TypeScript and CCXT, built around Smart Money Concepts and multi-timeframe analysis.
+
+The mobile apps are in App Store and Google Play review; store links will follow on [kahraman.pro/work](https://kahraman.pro/work).
 
 ## 🛠 What I do for clients
 
@@ -42,7 +46,7 @@ I work alone, so you talk to the person writing the code. You get the code, the 
 
 ## 💬 Work with me
 
-Open for freelance projects and AI consulting. Reach me on [Upwork](UPWORK_URL), book a [free 30 minute call](https://calendly.com/mkahraman-work/30min), or write to **hello@kahraman.pro**. I reply within one working day.
+Open for freelance projects and AI consulting. Reach me on [Upwork](https://www.upwork.com/freelancers/~014a9ab0f0d2aab6f3), book a [free 30 minute call](https://calendly.com/mkahraman-work/30min), or write to **hello@kahraman.pro**. I reply within one working day.
 
 ## ⚡ Stack
 
